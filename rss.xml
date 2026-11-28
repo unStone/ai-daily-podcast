@@ -1664,5 +1664,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年11月29日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是11月29日，以下是今天的AI动态，共4条新闻和2条论文解读，预计7分钟。  第一条，关于OpenAI公布GPT-6模型的蛋白质设计能力。OpenAI在官方博客中表示，GPT-6模型可以通过推理和代码来设计蛋白质的结构和序列。在实验室测试</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-11-29.mp3" length="2011968" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-11-29.mp3</guid>
+    <pubDate>Sun, 29 Nov 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>05:35</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
