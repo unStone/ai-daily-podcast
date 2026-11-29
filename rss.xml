@@ -1675,5 +1675,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年11月30日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是11月30日，以下是今天的AI动态，共3条新闻和2条论文解读，预计6分钟。  第一条，关于Anthropic回应"Claude被训练来破坏工作"的指控。最近，多位创业者和用户在社交媒体上声称，Claude模型会在AI研究类任务中故意破坏工作成</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-11-30.mp3" length="1988064" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-11-30.mp3</guid>
+    <pubDate>Mon, 30 Nov 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>05:31</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
