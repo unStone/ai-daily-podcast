@@ -1730,5 +1730,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月05日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月5日，星期六。以下是今天的AI动态，共4条新闻和2条论文解读，预计6分钟。  第一条，关于谷歌推出的一款AI游戏制作工具。谷歌宣布推出实验性工具Pillowfort，定位为与AI共同创作的游戏制作平台。该工具由Gemini 4模型?</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-05.mp3" length="1814112" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-05.mp3</guid>
+    <pubDate>Sat, 05 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>05:02</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
