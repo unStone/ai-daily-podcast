@@ -1763,5 +1763,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月08日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月8日，以下是今天的AI动态，共4条新闻加2条论文解读，预计7分钟。  第一条，关于几家AI公司推动不同平台的AI代理互相打通的消息。 OpenAI、英伟达、微软和Notion宣布支持一项新的倡议，目标是让不同平台上的AI代理能?</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-08.mp3" length="1481760" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-08.mp3</guid>
+    <pubDate>Tue, 08 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>04:06</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
