@@ -1774,5 +1774,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月09日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月9日，以下是今天的AI动态，共4条新闻和2条论文解读，预计8分钟。  第一条，关于谷歌发布新一代图像模型Nano Banana 3。 谷歌在12月8日发布了图像生成模型Nano Banana 3，主打专业图像编辑场景。这个模型可以把一张图片??</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-09.mp3" length="2506032" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-09.mp3</guid>
+    <pubDate>Wed, 09 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>06:57</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
