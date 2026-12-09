@@ -1785,5 +1785,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月10日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月10日，以下是今天的AI动态，共4条新闻，加2条论文解读，预计5分钟。  第一条，关于谷歌的工作型AI智能体。  谷歌开始在全球范围推出Gemini智能体的工作版本。这个智能体可以在Google Workspace系列办公软件内部完成任??</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-10.mp3" length="1679040" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-10.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>04:39</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
