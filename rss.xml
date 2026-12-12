@@ -1818,5 +1818,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月13日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月13日，以下是今天的AI动态，共4条新闻和2条论文解读，预计7分钟。  第一条，关于Ai2与Google Cloud公布下一代Olmo模型的早期训练结果。 12月10日，艾伦人工智能研究所与Google Cloud在NeurIPS会议期间分享了下一代Olmo模型的??</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-13.mp3" length="2540448" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-13.mp3</guid>
+    <pubDate>Sun, 13 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>07:03</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
