@@ -1829,5 +1829,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月14日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月14日，以下是今天的AI动态，共4条新闻和2条论文解读，预计8分钟。  第一条，关于Anthropic公布的近五十万人AI使用调查。 12月10日，Anthropic研究院发布报告，汇总了来自一百八十个国家的四十九万零七十四名Claude和Claude</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-14.mp3" length="2764800" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-14.mp3</guid>
+    <pubDate>Mon, 14 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>07:40</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
