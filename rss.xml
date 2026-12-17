@@ -1873,5 +1873,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月18日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月18日，星期五，以下是今天的AI动态。今天共有4条新闻和2条论文解读，预计用时10分钟左右。  第一条，关于Mistral发布Mistral 5 Nano和Flash两款开放权重模型预览版。  法国AI公司Mistral在12月17日发布了Mistral 5系列的两款预?</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-18.mp3" length="3863376" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-18.mp3</guid>
+    <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>10:43</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
