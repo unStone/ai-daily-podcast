@@ -1895,5 +1895,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月20日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月20日，以下是今天的AI动态，共4条新闻和2条论文解读，预计10分钟。  第一条，关于Google DeepMind发布Gemini Helium模型。Google在12月18日发布了Gemini Helium，面向高并发工作流、并行子智能体和复杂多步骤任务。官方数据显示</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-20.mp3" length="2921760" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-20.mp3</guid>
+    <pubDate>Sun, 20 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>08:06</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
