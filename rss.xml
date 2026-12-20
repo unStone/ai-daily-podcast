@@ -1906,5 +1906,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月21日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月21日，以下是今天的AI动态，共4条新闻和2条论文解读，预计8分钟。  第一条，关于OpenAI宣称解决一道千禧年数学难题。 OpenAI研究人员丹·罗伯茨在社交平台X上表示，公司在公开的数学结果仓库中更新了一项成果，称解</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-21.mp3" length="3017376" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-21.mp3</guid>
+    <pubDate>Mon, 21 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>08:22</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
