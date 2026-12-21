@@ -1917,5 +1917,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月22日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月22日，以下是今天的AI动态，共4条新闻加2条论文解读，预计6分钟。  第一条，关于Anthropic发布新一代Claude模型。  12月21日，Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6两个新模型，官方定位是面向编程、分析和设计场景??</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-22.mp3" length="2063232" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-22.mp3</guid>
+    <pubDate>Tue, 22 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>05:43</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
