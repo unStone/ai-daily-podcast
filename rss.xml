@@ -1983,5 +1983,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月28日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月28日，以下是今天的AI动态，共2条新闻和2条论文解读，预计6分钟。  第一条，关于谷歌为Gemini模型添加密码学防护。  谷歌宣布，将采取措施，防止其最新的Gemini人工智能模型被用于破解广泛使用的加密方案。谷歌更??</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-28.mp3" length="1860912" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-28.mp3</guid>
+    <pubDate>Mon, 28 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>05:10</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
