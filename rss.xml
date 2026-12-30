@@ -2016,5 +2016,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2026年12月31日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是12月31日，以下是今天的AI动态，共4条新闻和2条论文解读，预计6分钟。  第一条，关于谷歌Gemini模型代码泄露事件。据英国金融时报报道，美国联邦调查局正在调查一起针对谷歌的网络攻击。这次攻击导致黑客窃取了谷歌?</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-31.mp3" length="1660608" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2026/master/episodes/2026-12-31.mp3</guid>
+    <pubDate>Thu, 31 Dec 2026 08:30:00 +0800</pubDate>
+    <itunes:duration>04:36</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
