@@ -2027,5 +2027,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2027年01月01日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是1月1日，星期五，以下是今天的AI动态，共三条新闻和两条论文解读，预计五分钟左右。  第一条，关于人工智能在数学研究中的新进展。 据纽约时报报道，OpenAI今年秋天派出AI智能体寻找数学和计算机科学领域的突破。这</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2027/master/episodes/2027-01-01.mp3" length="1697184" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2027/master/episodes/2027-01-01.mp3</guid>
+    <pubDate>Fri, 01 Jan 2027 08:30:00 +0800</pubDate>
+    <itunes:duration>04:42</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
