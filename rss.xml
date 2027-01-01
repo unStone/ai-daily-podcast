@@ -2038,5 +2038,16 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
 
+  <item>
+    <title>AI 早报 - 2027年01月02日</title>
+    <itunes:author>ssstone</itunes:author>
+    <description>今天是1月2日，以下是今天的AI动态，共3条新闻和2条论文解读，预计7分钟。  第一条，关于微软发布统一三维生成模型TRELLIS点3。 微软发布了TRELLIS点3，这是一个统一的3D生成基础模型。它不使用VAE，直接在显式几何上进行流匹??</description>
+    <enclosure url="https://raw.githubusercontent.com/unStone/ai-daily-audio-2027/master/episodes/2027-01-02.mp3" length="1524960" type="audio/mpeg"/>
+    <guid>https://raw.githubusercontent.com/unStone/ai-daily-audio-2027/master/episodes/2027-01-02.mp3</guid>
+    <pubDate>Sat, 02 Jan 2027 08:30:00 +0800</pubDate>
+    <itunes:duration>04:14</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
 </channel>
 </rss>
